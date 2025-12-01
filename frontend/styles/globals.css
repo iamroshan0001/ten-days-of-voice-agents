@@ -38,39 +38,39 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
-/* 🛍️ E-COMMERCE THEME - Modern Blue/Purple Shopping Colors */
+/* 🎭 IMPROV BATTLE THEME - Dramatic Stage Show Colors */
 .dark {
-  --background: oklch(0.96 0.03 250);        /* Very light blue-purple background */
-  --foreground: oklch(0.25 0.08 260);        /* Deep blue-purple text */
-  --card: oklch(0.99 0.01 250);              /* Almost white cards */
-  --card-foreground: oklch(0.25 0.08 260);   /* Deep blue card text */
-  --popover: oklch(0.97 0.02 250);           /* Light blue popover */
-  --popover-foreground: oklch(0.25 0.08 260);
-  --primary: oklch(0.55 0.20 260);           /* Vibrant blue-purple primary */
-  --primary-foreground: oklch(0.98 0.01 250); /* Light text on primary */
-  --secondary: oklch(0.90 0.05 250);         /* Light blue secondary */
-  --secondary-foreground: oklch(0.25 0.08 260);
-  --muted: oklch(0.88 0.04 250);             /* Muted blue */
-  --muted-foreground: oklch(0.50 0.08 260);  /* Medium blue muted text */
-  --accent: oklch(0.60 0.18 290);            /* Purple accent */
-  --accent-foreground: oklch(0.98 0.01 250);
-  --destructive: oklch(0.60 0.20 20);        /* Red for errors */
-  --border: oklch(0.85 0.05 250);            /* Light blue borders */
-  --input: oklch(0.95 0.03 250);             /* Very light blue inputs */
-  --ring: oklch(0.55 0.20 260);              /* Blue focus ring */
-  --chart-1: oklch(0.55 0.20 260);           /* Blue charts */
-  --chart-2: oklch(0.60 0.18 290);
-  --chart-3: oklch(0.65 0.15 320);
-  --chart-4: oklch(0.70 0.12 230);
-  --chart-5: oklch(0.75 0.10 270);
-  --sidebar: oklch(0.97 0.02 250);           /* Light blue sidebar */
-  --sidebar-foreground: oklch(0.25 0.08 260);
-  --sidebar-primary: oklch(0.55 0.20 260);
-  --sidebar-primary-foreground: oklch(0.98 0.01 250);
-  --sidebar-accent: oklch(0.90 0.05 250);
-  --sidebar-accent-foreground: oklch(0.25 0.08 260);
-  --sidebar-border: oklch(0.85 0.05 250);
-  --sidebar-ring: oklch(0.55 0.20 260);
+  --background: oklch(0.20 0.10 330);        /* Deep purple-red stage background */
+  --foreground: oklch(0.92 0.08 50);         /* Warm gold/yellow text */
+  --card: oklch(0.28 0.12 330);              /* Dark purple-red cards */
+  --card-foreground: oklch(0.92 0.08 50);    /* Gold card text */
+  --popover: oklch(0.24 0.10 330);           /* Darker purple popover */
+  --popover-foreground: oklch(0.92 0.08 50);
+  --primary: oklch(0.70 0.20 50);            /* Vibrant yellow-orange primary (spotlight) */
+  --primary-foreground: oklch(0.20 0.10 330); /* Dark text on primary */
+  --secondary: oklch(0.40 0.15 330);         /* Medium purple secondary */
+  --secondary-foreground: oklch(0.92 0.08 50);
+  --muted: oklch(0.35 0.12 330);             /* Muted purple */
+  --muted-foreground: oklch(0.65 0.10 50);   /* Medium gold muted text */
+  --accent: oklch(0.65 0.22 30);             /* Bright orange accent (stage lights) */
+  --accent-foreground: oklch(0.98 0.02 50);
+  --destructive: oklch(0.60 0.24 20);        /* Red for errors */
+  --border: oklch(0.45 0.15 330);            /* Purple-red borders */
+  --input: oklch(0.32 0.12 330);             /* Dark purple inputs */
+  --ring: oklch(0.70 0.20 50);               /* Yellow focus ring (spotlight) */
+  --chart-1: oklch(0.70 0.20 50);            /* Yellow charts */
+  --chart-2: oklch(0.65 0.22 30);
+  --chart-3: oklch(0.60 0.18 340);
+  --chart-4: oklch(0.55 0.20 10);
+  --chart-5: oklch(0.75 0.15 60);
+  --sidebar: oklch(0.24 0.10 330);           /* Dark purple sidebar */
+  --sidebar-foreground: oklch(0.92 0.08 50);
+  --sidebar-primary: oklch(0.70 0.20 50);
+  --sidebar-primary-foreground: oklch(0.20 0.10 330);
+  --sidebar-accent: oklch(0.40 0.15 330);
+  --sidebar-accent-foreground: oklch(0.92 0.08 50);
+  --sidebar-border: oklch(0.45 0.15 330);
+  --sidebar-ring: oklch(0.70 0.20 50);
 }
 
 @theme inline {

@@ -1,39 +1,41 @@
 import { Button } from '@/components/livekit/button';
 
-function ShoppingBagIcon() {
+function SpotlightIcon() {
   return (
     <div className="relative mb-8">
-      {/* Animated gradient glow */}
+      {/* Stage lights effect */}
       <div className="absolute inset-0 flex items-center justify-center">
-        <div className="h-32 w-32 rounded-full bg-gradient-to-r from-blue-500/30 via-purple-500/30 to-pink-500/30 animate-pulse" />
+        <div className="h-40 w-40 rounded-full bg-gradient-to-r from-yellow-400/40 via-orange-500/40 to-red-500/40 animate-pulse" />
       </div>
       
-      {/* Shopping bag with sparkles */}
+      {/* Microphone with stage lights */}
       <div className="relative flex items-center justify-center">
-        <svg className="h-24 w-24 text-blue-600 drop-shadow-xl" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.5}>
-          <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+        <svg className="h-28 w-28 text-yellow-500 drop-shadow-2xl" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+          <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
         </svg>
-        {/* Floating particles */}
-        <div className="absolute -top-2 -right-2 text-2xl animate-bounce">✨</div>
-        <div className="absolute -bottom-2 -left-2 text-xl animate-bounce" style={{ animationDelay: '0.2s' }}>🛍️</div>
-        <div className="absolute top-0 left-10 text-lg animate-bounce" style={{ animationDelay: '0.4s' }}>💳</div>
+        {/* Sparkle effects */}
+        <div className="absolute -top-4 -right-4 text-3xl animate-bounce">✨</div>
+        <div className="absolute -bottom-3 -left-4 text-2xl animate-bounce" style={{ animationDelay: '0.2s' }}>🎭</div>
+        <div className="absolute top-0 right-12 text-2xl animate-bounce" style={{ animationDelay: '0.4s' }}>🌟</div>
+        <div className="absolute -top-2 left-10 text-xl animate-bounce" style={{ animationDelay: '0.6s' }}>🎪</div>
       </div>
     </div>
   );
 }
 
-function MicIcon({ className }: { className?: string }) {
+function TheaterIcon({ className }: { className?: string }) {
   return (
     <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
-      <path strokeLinecap="round" strokeLinejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z" />
     </svg>
   );
 }
 
-function SparkleIcon({ className }: { className?: string }) {
+function TrophyIcon({ className }: { className?: string }) {
   return (
     <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
-      <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
     </svg>
   );
 }
@@ -49,82 +51,87 @@ export const WelcomeView = ({
   ref,
 }: React.ComponentProps<'div'> & WelcomeViewProps) => {
   return (
-    <div ref={ref} className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 relative overflow-hidden">
-      {/* Animated background shapes */}
+    <div ref={ref} className="min-h-screen bg-gradient-to-br from-purple-900 via-pink-900 to-red-900 relative overflow-hidden">
+      {/* Animated stage curtains effect */}
       <div className="absolute inset-0 opacity-20">
-        <div className="absolute top-20 left-20 w-32 h-32 bg-blue-400 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-32 w-40 h-40 bg-purple-400 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
-        <div className="absolute top-1/2 left-1/3 w-24 h-24 bg-pink-400 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute top-0 left-0 w-1/4 h-full bg-gradient-to-r from-red-800 to-transparent"></div>
+        <div className="absolute top-0 right-0 w-1/4 h-full bg-gradient-to-l from-red-800 to-transparent"></div>
+      </div>
+
+      {/* Spotlight beams */}
+      <div className="absolute inset-0 opacity-10">
+        <div className="absolute top-0 left-1/4 w-2 h-full bg-yellow-300 blur-xl animate-pulse"></div>
+        <div className="absolute top-0 right-1/4 w-2 h-full bg-yellow-300 blur-xl animate-pulse" style={{ animationDelay: '0.5s' }}></div>
+        <div className="absolute top-0 left-1/2 w-3 h-full bg-white blur-2xl animate-pulse" style={{ animationDelay: '1s' }}></div>
       </div>
 
       <section className="relative z-10 flex flex-col items-center justify-center text-center px-4 py-12">
-        <ShoppingBagIcon />
+        <SpotlightIcon />
 
-        {/* Brand header */}
+        {/* Show title */}
         <div className="mb-6">
-          <div className="text-sm uppercase tracking-widest text-blue-600 mb-2 font-semibold">
-            🤖 AI-Powered Shopping
+          <div className="text-sm uppercase tracking-widest text-yellow-300 mb-2 font-bold animate-pulse">
+            🎬 LIVE FROM THE STAGE 🎬
           </div>
-          <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-3 drop-shadow-sm">
-            VoiceShop AI
+          <h1 className="text-6xl font-black bg-gradient-to-r from-yellow-300 via-orange-400 to-red-400 bg-clip-text text-transparent mb-3 drop-shadow-2xl">
+            IMPROV BATTLE
           </h1>
-          <p className="text-xl text-purple-700 font-medium">
-            Shop Smarter with Your Voice
+          <p className="text-2xl text-pink-200 font-bold">
+            The Ultimate Voice Comedy Showdown!
           </p>
         </div>
 
-        {/* Value proposition */}
-        <div className="bg-gradient-to-br from-white/90 to-blue-50/90 backdrop-blur-sm border-2 border-blue-200 rounded-2xl p-6 max-w-2xl mb-8 shadow-xl">
+        {/* Show description */}
+        <div className="bg-gradient-to-br from-yellow-600/30 to-orange-600/30 border-4 border-yellow-500/50 rounded-2xl p-6 max-w-2xl mb-8 backdrop-blur-sm shadow-2xl">
           <div className="flex items-start gap-3 mb-3">
-            <MicIcon className="h-6 w-6 text-blue-600 flex-shrink-0 mt-1" />
+            <TheaterIcon className="h-7 w-7 text-yellow-300 flex-shrink-0 mt-1" />
             <div className="text-left">
-              <p className="text-blue-900 font-semibold mb-2">
-                Your Personal Shopping Assistant
+              <p className="text-yellow-100 font-bold text-lg mb-2">
+                🎭 How It Works
               </p>
-              <p className="text-blue-700 text-sm leading-relaxed">
-                Browse products, check prices, and place orders - all through natural conversation. 
-                No typing, no clicking, just tell me what you need and I'll handle the rest!
+              <p className="text-yellow-200 text-sm leading-relaxed">
+                Your AI host will throw wild scenarios at you - act them out on the spot! 
+                Play a time-traveling tour guide, a barista with magical coffee, or a waiter whose food escaped. 
+                The host will react, critique, and keep you on your toes!
               </p>
             </div>
           </div>
         </div>
 
-        {/* Feature cards */}
+        {/* Game features */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl mb-8">
-          <div className="bg-blue-100/80 border-2 border-blue-300 rounded-xl p-5 backdrop-blur-sm hover:scale-105 transition-transform">
-            <div className="text-4xl mb-2">🔍</div>
-            <p className="text-sm font-bold text-blue-900">Smart Search</p>
-            <p className="text-xs text-blue-700 mt-1">"Show me hoodies under ₹2000"</p>
+          <div className="bg-purple-800/60 border-3 border-purple-500 rounded-xl p-5 backdrop-blur-sm hover:scale-105 transition-transform">
+            <div className="text-4xl mb-2">🎪</div>
+            <p className="text-sm font-bold text-purple-100">Random Scenarios</p>
+            <p className="text-xs text-purple-300 mt-1">Never know what's coming!</p>
           </div>
           
-          <div className="bg-purple-100/80 border-2 border-purple-300 rounded-xl p-5 backdrop-blur-sm hover:scale-105 transition-transform">
-            <div className="text-4xl mb-2">🛒</div>
-            <p className="text-sm font-bold text-purple-900">Instant Orders</p>
-            <p className="text-xs text-purple-700 mt-1">"I'll buy the second one"</p>
+          <div className="bg-pink-800/60 border-3 border-pink-500 rounded-xl p-5 backdrop-blur-sm hover:scale-105 transition-transform">
+            <div className="text-4xl mb-2">😂</div>
+            <p className="text-sm font-bold text-pink-100">Live Reactions</p>
+            <p className="text-xs text-pink-300 mt-1">Host critiques your performance</p>
           </div>
           
-          <div className="bg-pink-100/80 border-2 border-pink-300 rounded-xl p-5 backdrop-blur-sm hover:scale-105 transition-transform">
-            <div className="text-4xl mb-2">📦</div>
-            <p className="text-sm font-bold text-pink-900">Order Tracking</p>
-            <p className="text-xs text-pink-700 mt-1">"What did I just buy?"</p>
+          <div className="bg-red-800/60 border-3 border-red-500 rounded-xl p-5 backdrop-blur-sm hover:scale-105 transition-transform">
+            <div className="text-4xl mb-2">🏆</div>
+            <p className="text-sm font-bold text-red-100">Grand Finale</p>
+            <p className="text-xs text-red-300 mt-1">Final host review</p>
           </div>
         </div>
 
-        {/* CTA Button */}
+        {/* Epic CTA */}
         <div className="mb-8">
-          <Button 
-            variant="primary" 
-            size="lg" 
-            onClick={onStartCall} 
-            className="w-96 font-bold text-xl bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 hover:from-blue-700 hover:via-purple-700 hover:to-pink-700 shadow-2xl shadow-purple-500/50 border-2 border-white/50 transition-all duration-300 hover:scale-105"
-          >
-            {startButtonText}
-          </Button>
-          <p className="text-purple-600 text-xs mt-3 italic font-medium">
-            🎤 Just speak naturally - I understand!
-          </p>
+          <div className="bg-gradient-to-r from-yellow-500 via-orange-500 to-red-500 p-1 rounded-full mb-4 animate-pulse">
+            <Button 
+              variant="primary" 
+              size="lg" 
+              onClick={onStartCall} 
+              className="w-96 font-black text-2xl bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 hover:from-yellow-500 hover:via-orange-500 hover:to-red-500 shadow-2xl text-purple-900 border-4 border-yellow-300 transition-all duration-300 hover:scale-110"
+            >
+              {startButtonText}
+            </Button>
+          </div>
         </div>
-
       </section>
     </div>
   );
